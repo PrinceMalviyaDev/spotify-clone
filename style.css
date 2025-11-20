@@ -1,29 +1,84 @@
-*{
+@import url("https://fonts.googleapis.com/css2?family=Baloo+Bhai+2:wght@400..800&display=swap");
+
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family:'Baloo Bhai 2', sans-serif;
 }
 
-html, body{
-    width:100%;
-    height:100%;
-    /* background-color: black;
-    color:white; */
+html,
+body {
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    color:white;
 }
 
-.left{
+.left {
     width: 25vw;
     padding: 10px;
 }
 
-.right{
+.right {
     width: 75vw;
 }
 
-.home ul li{
-    display:flex;
-    gap:15px;
+.home ul li {
+    display: flex;
+    gap: 15px;
     width: 14px;
     list-style: none;
     padding-top: 13px;
+    font-weight: bold;
+}
+
+.heading {
+    display:flex;
+    gap:15px;
+    width: 100%;
+    padding-top: 14px;
+    padding:23px 14px;
+    font-weight:bold;
+    align-items:center;
+    font-size: 13px;
+}
+
+.heading img{
+    width: 30px;
+}
+
+.library{
+    min-height: 80vh;
+    position: relative;
+}
+
+.footer{
+    display:flex;
+    font-size: 10px;
+    gap:13px;
+    position: absolute;
+    bottom:0;
+}
+
+.footer a{
+    color:grey;
+}
+
+.right {
+    margin: 16px 0;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    background-color:rgb(34, 34, 34);
+}
+
+.header > *{
+    padding: 20px;
+}
+
+.spotifyPlaylists {
+    padding: 16px;
 }
